@@ -1,0 +1,21 @@
+#buttons{
+    text-align: center;
+}
+#myLabel{
+    text-align:center;
+    font-size: 6em;
+    color:aqua;
+    font-style:verdana;
+    display: block;
+}
+.myBtn{
+color: black;
+background-color: red;
+border-radius: 20px;
+font-size: 1.2em;
+
+}
+.myBtn:hover{
+    background-color: orange;
+
+}
